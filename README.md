@@ -23,28 +23,22 @@ A short video of an earlier development model demonstrating the system in operat
 
 ## Project Status
 
+**This repository is therefore a snapshot of the project prior to its full public release after the final submission of the dissertation.**
+
 This repository is currently a **temporary public-facing showcase** for the project while the associated dissertation is undergoing completion and approval.
 
 Detailed technical information is intentionally withheld until the dissertation has been approved.
-
-Currently available:
-
-* Final prototype photograph
-* Development prototype demonstration
-* High-level project description
 
 Technical documentation, design details, implementation, experimental data, and other research materials will be considered for release following dissertation approval, subject to applicable academic and intellectual-property requirements.
 
 ## Future Release
 
-Following approval, this repository may be expanded to include:
+Following approval, this repository will be expanded to include:
 
 * Technical system description
 * CAD and mechanical design
 * Electronics and control
 * Software/firmware
-* Experimental methodology
-* Results and analysis
 * Additional media
 
 **This repository is therefore a snapshot of the project prior to its full public release.**
