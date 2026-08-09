@@ -1,8 +1,9 @@
+
 # Tendon-Driven Soft Robotic Glove
 
 **Dissertation Research Project | Soft Robotics | Wearable Robotics**
 
-![Final Prototype](images/final-prototype.jpg)
+<img width="2478" height="1910" alt="Final Glove and Stand" src="https://github.com/user-attachments/assets/ef78490a-e366-480f-87c2-2252116e2707" />
 
 *A tendon-driven soft robotic glove developed as part of my dissertation research.*
 
